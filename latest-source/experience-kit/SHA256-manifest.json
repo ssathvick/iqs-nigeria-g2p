@@ -129,15 +129,15 @@
   },
   {
     "path": "branding-source/build.cjs",
-    "sha256": "bafca9c675405e904c1e7d370acfdbe08273b1d79be827a9a9d5f20956d213c0"
+    "sha256": "2c56865505049e9ffb8d7e08d6877dfb395421b35c520efb7a15a15ecdda8a6d"
   },
   {
     "path": "branding-source/export.jsx",
-    "sha256": "e263ab48370ac1ed847a1c16fe22cbb354ffefcaac5ec90004d0a8c6744b0098"
+    "sha256": "706fd01e939e3f457ee698788ca66070146c1e480e94b09073c26db54cbcb58e"
   },
   {
     "path": "branding-source/outline.jsx",
-    "sha256": "e65aab0176c58c4dd91f9e2fd7e7a46311ec59589360d10e3a2671ae5695c8b2"
+    "sha256": "6e173398ab05d0769373461f62c2f0b0cc2d8d4d7a4b1417ef467c5f25637401"
   },
   {
     "path": "branding-source/reference-nipc.jpg",
